@@ -1,190 +1,180 @@
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Ankita Khartmol — Models to Systems to Products" />
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ankitakhartmol/"><strong>LinkedIn</strong></a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/Ankita2525?tab=repositories"><strong>Repositories</strong></a>
-</p>
+<div align="center">
+
+# Ankita A Khartmol
+
+**Software Engineer · Applied AI · Intelligent Systems**
+
+### Building AI systems that reason, act, and verify.
+
+MS Computer Science — University of Southern California  
+Previously at HARMAN Connected Services
+
+[LinkedIn](https://www.linkedin.com/in/ankitakhartmol/) · [Repositories](https://github.com/Ankita2525?tab=repositories)
+
+</div>
 
 ---
 
-## About
+## About Me
 
-I’m a **Software Engineer working across applied AI, machine learning, and backend software systems**.
+I'm a software engineer working at the intersection of applied AI, backend engineering, and intelligent product development.
 
-I like building the layer between **“the model works”** and **“the product works reliably”** - agents that use tools, retrieval systems grounded in real data, APIs that manage state safely, and AI features that fit into complete products.
+I'm particularly interested in what happens beyond model inference: how AI systems retrieve knowledge, make decisions, interact with tools, manage state, execute controlled actions, and verify their outcomes.
 
-- 🎓 **MS in Computer Science - University of Southern California**
-- 🔬 **Research:** robustness and evaluation of vision language models
-- ⚙️ **Previously:** production software, NLP/voice systems, APIs, and ML inference at HARMAN
-- 🎯 **Focus:** Agentic AI · AI Evaluation · Multimodal ML · Backend Systems · Full Stack AI
+My work combines hands-on software engineering with research in multimodal AI, model robustness, and evaluation.
 
 ---
 
 ## Selected Engineering
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01 / Infrastructure Intelligence
 
-### 🚨 [OpsPilot](https://github.com/Ankita2525/opspilot)
+# [OpsPilot](https://github.com/Ankita2525/opspilot)
 
-**⭐ Flagship - Autonomous production engineering agent**
+**Agentic Incident Investigation & Remediation**
 
-Investigates live service incidents using metrics, logs, deployment context, and runtime evidence; generates evidence grounded diagnoses; requires human approval for risky remediation; and verifies recovery using fresh post action telemetry.
+*Investigate. Diagnose. Remediate. Verify.*
 
-`Python` `FastAPI` `Next.js` `PostgreSQL` `Prometheus` `OpenTelemetry` `Grafana Loki` `Groq` `Docker` `Cloud Run`
+An AI-powered incident response system that investigates service failures using metrics, logs, deployment history, and runtime evidence.
 
-**Signal:** agentic AI · observability · human-in-the-loop safety · evaluation · verified remediation
+- Evidence-grounded root cause analysis.
+- Human-approved remediation workflows.
+- Recovery verification using fresh telemetry.
+- Durable incident state, execution provenance, and audit trails.
+- Structured AI evaluation and observability.
 
-[**🚀 Live Demo**](https://opspilot-chi.vercel.app)
+`Python` `FastAPI` `LangGraph` `Next.js` `PostgreSQL` `Prometheus` `OpenTelemetry` `Docker`
 
-</td>
-<td width="50%" valign="top">
-
-### 📅 [SchedMate AI](https://github.com/Ankita2525/Schedmate-AI)
-
-**Agentic scheduling with verified tool execution**
-
-A local-first scheduling agent where the LLM handles intent and tool selection while deterministic application code handles calendar state, conflict detection, persistence, time parsing, and execution verification.
-
-`Python` `FastAPI` `LangChain` `Ollama` `FAISS` `WebSockets`
-
-**Signal:** tool calling agents · semantic memory · guardrails · async backend
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🧬 [RepoVerse](https://github.com/Ankita2525/RepoVerse)
-
-**RAG-powered intelligence for software repositories**
-
-Turns GitHub repositories into searchable engineering knowledge by ingesting source files, generating summaries and embeddings, storing vectors in PostgreSQL, and retrieving grounded context for codebase Q&A.
-
-`Next.js` `TypeScript` `Gemini` `LangChain` `PostgreSQL` `pgvector`
-
-**Signal:** code RAG · semantic retrieval · GitHub integrations · full-stack AI
-
-</td>
-<td width="50%" valign="top">
-
-### 🎙️ [ConvoWeave AI](https://github.com/Ankita2525/ConvoWeave-AI)
-
-**Real-time AI agents for live meetings**
-
-Connects reusable AI agents to live meetings, then carries the conversation into post-meeting workflows through recording, transcription, background processing, summaries, and contextual Ask AI experiences.
-
-`Next.js` `TypeScript` `OpenAI Realtime` `Stream` `tRPC` `Inngest`
-
-**Signal:** realtime AI · speech/audio workflows · event-driven processing · persistent context
-
-</td>
-</tr>
-</table>
+[Explore Source Code](https://github.com/Ankita2525/opspilot) · [Product Demo](https://opspilot-chi.vercel.app)
 
 ---
 
-## Research + ML
+### 02 / Customer Intelligence
 
-### 🔬 Robustness Evaluation of Vision-Language Models - USC
+# [Escalyn AI](https://github.com/Ankita2525/Escalyn-AI)
 
-Studying how multimodal models behave under visual and linguistic perturbations, with an emphasis on robustness, model evaluation, prompt sensitivity, hallucination, and failure analysis.
+**Agentic Customer Support & Resolution Platform**
 
-`Vision-Language Models` · `Multimodal Evaluation` · `Model Robustness`
+*Beyond conversations. Intelligent resolutions.*
 
-### 🌐 [Semantic Drift in Code-Switched Context](https://github.com/Ankita2525/Semantic-Drift-in-Code-Switched-Context)
+A multi-tenant AI platform connecting conversational intelligence with knowledge-grounded reasoning, controlled business actions, and human collaboration.
 
-A multilingual data-quality and experiment enablement pipeline for converting noisy code-switched corpora into clean, aligned, reproducible ML-ready datasets.
+- Supervisor-driven multi-agent orchestration.
+- Knowledge-grounded RAG and evidence verification.
+- Policy-controlled transactional workflows.
+- Customer confirmation and manager approval.
+- Real-time human handoff and support operations.
+- Agent Intelligence Map and AI Performance Lab.
+- Voice interaction, MCP, and website knowledge ingestion.
+- PostgreSQL row-level security and tenant isolation.
 
-`Multilingual NLP` · `Code Switching` · `LID / NER` · `Data Pipelines`
+`Python` `FastAPI` `LangGraph` `Next.js` `TypeScript` `PostgreSQL` `pgvector` `Groq` `Docker`
 
-### 🧑‍🏫 [LearnFlow AI](https://github.com/Ankita2525/LearnFlow-AI)
-
-A stateful multi agent learning system where specialized agents refine an objective, collaborate on curriculum planning, synthesize a syllabus, and guide the learner through it.
-
-`Multi-Agent Systems` · `LLM Orchestration` · `Stateful AI` · `Human-in-the-Loop`
+[Explore Source Code](https://github.com/Ankita2525/Escalyn-AI) · [Watch Product Film](https://github.com/Ankita2525/Escalyn-AI/releases/tag/product-demo-v1)
 
 ---
 
-## How I Build AI Systems
+### 03 / Codebase Intelligence
 
-```text
-          context / data
-                ↓
-        ┌────────────────┐
-        │  model / agent │
-        └───────┬────────┘
-                │ reason + choose
-                ↓
-        ┌────────────────┐
-        │ tools / APIs   │
-        └───────┬────────┘
-                │ validate + execute
-                ↓
-        ┌────────────────┐
-        │ state / data   │
-        └───────┬────────┘
-                │ observe + verify
-                ↓
-        ┌────────────────┐
-        │    product     │
-        └────────────────┘
+# [RepoVerse](https://github.com/Ankita2525/RepoVerse)
+
+**AI-Powered Codebase Intelligence Platform**
+
+*Making complex codebases easier to understand.*
+
+A repository-aware intelligence system that transforms source code, commit history, and engineering context into searchable knowledge.
+
+- Automated GitHub repository ingestion.
+- File-level summaries and semantic indexing.
+- Grounded codebase Q&A with source references.
+- AI-powered commit and code-diff analysis.
+- Engineering meeting intelligence.
+- Collaborative project knowledge and saved Q&A.
+- Authentication, usage metering, and payment integrations.
+
+`Next.js` `TypeScript` `React` `tRPC` `Prisma` `PostgreSQL` `pgvector` `Gemini`
+
+[Explore Source Code](https://github.com/Ankita2525/RepoVerse)
+
+---
+
+## How I Engineer AI Systems
+
+```mermaid
+flowchart LR
+    A["Context & Data"] --> B["Agent Reasoning"]
+    B --> C["Policy & Validation"]
+    C --> D["Tool Execution"]
+    D --> E["Outcome Verification"]
+    E -. Feedback .-> A
 ```
 
 **Models reason. Systems validate. Products earn trust.**
 
-I care about retrieval quality, tool boundaries, state transitions, failure paths, latency, persistence, observability, and the human experience around AI.
+I approach AI engineering as a systems problem, focusing on retrieval quality, reliable tool execution, authorization boundaries, state management, failure recovery, observability, and measurable evaluation.
+
+| Engineering Focus | What I Care About |
+| :--- | :--- |
+| Agentic Intelligence | Orchestration, tool calling, bounded execution |
+| Knowledge Systems | Retrieval, grounding, citations, semantic search |
+| Reliable Execution | Idempotency, policy enforcement, state transitions |
+| AI Evaluation | Robustness, failure analysis, structured benchmarks |
+| System Security | Authorization, tenant isolation, human approval |
+| Product Engineering | End-to-end workflows, usability, observability |
 
 ---
 
-## Selected Stack
+## Experience & Research
 
-**Languages**  
-`Python` · `TypeScript` · `Java` · `C++` · `SQL`
+### University of Southern California
+**AI Systems Research**
 
-**AI / ML**  
-`PyTorch` · `TensorFlow` · `Transformers` · `LangChain` · `RAG` · `FAISS` · `OpenAI` · `Groq` · `Ollama` · `OpenCV`
+Investigating vision-language model robustness across visual and linguistic perturbations, with an emphasis on multimodal evaluation, hallucination analysis, reproducibility, and model failure patterns.
 
-**Backend / Data**  
-`FastAPI` · `Node.js` · `REST APIs` · `WebSockets` · `PostgreSQL` · `pgvector` · `SQLite`
+`PyTorch` `Hugging Face` `BLIP-2` `LLaVA` `OpenCV` `VQA`
 
-**Frontend**  
-`React` · `Next.js` · `TypeScript`
+### HARMAN Connected Services
+**Associate Engineer — Product Development**
 
-**Cloud / Observability**  
-`AWS` · `Google Cloud Run` · `Docker` · `GitHub Actions` · `Prometheus` · `OpenTelemetry` · `Grafana Loki` · `CI/CD` · `Linux`
+Built and supported production software systems spanning backend APIs, NLP and voice applications, model inference, cloud services, regression testing, and software reliability.
 
----
-
-## Experience Snapshot
-
-### HARMAN Connected Services - Associate Engineer - Product Development
-
-Built and supported production software and NLP systems across **backend APIs, spoken-language applications, model inference, AWS workflows, automation, and deployment-oriented engineering**.
+`Java` `Python` `REST APIs` `NLP` `AWS` `CI/CD`
 
 ---
 
-## Published Work
+## Technical Expertise
 
-### 📄 [Crime Interpretation and Forecasting Using Machine Learning](https://github.com/Ankita2525/Crime-Analysis)
-
-**IRJET · 2022**
-
-Applied machine-learning methods to crime interpretation and forecasting; the repository preserves the implementation and associated publication.
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | Python, Java, TypeScript, JavaScript, C++, SQL |
+| AI & Agents | LangGraph, LangChain, RAG, MCP, Tool Calling, LLM Evaluation |
+| Machine Learning | PyTorch, TensorFlow, Scikit-learn, Hugging Face, OpenCV |
+| Backend | FastAPI, Flask, Node.js, REST APIs, WebSockets, tRPC |
+| Frontend | React, Next.js, TypeScript |
+| Data & Retrieval | PostgreSQL, pgvector, Redis, SQLite, FAISS |
+| Cloud & Infrastructure | AWS, Google Cloud, Docker, GitHub Actions, Linux |
+| Observability | Prometheus, OpenTelemetry, Grafana Loki |
 
 ---
 
+## Education & Publication
 
-## A little beyond the code
+**University of Southern California**  
+Master of Science in Computer Science
 
-I’m naturally curious about how things work - and even more interested in turning them into something people can actually use.
+**Dayananda Sagar College of Engineering**  
+Bachelor of Engineering in Computer Science and Engineering
 
-<p align="center">
-  <strong>Build the intelligence. Engineer the system. Ship the product.</strong>
-</p>
+**Published Research — IRJET, 2022**  
+Crime Interpretation and Forecasting Using Machine Learning
 
+---
+
+<div align="center">
+
+### Build the intelligence. Engineer the system. Ship the product.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/ankitakhartmol/)
+
+</div>
