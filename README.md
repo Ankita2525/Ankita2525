@@ -1,63 +1,193 @@
-<p align="center"><img src="assets/editorial/hero.png" alt="Ankita A Khartmol — Software Engineer &amp; AI Systems Builder. I build for the moments the demo doesn&#x27;t show. Applied AI, reliable systems, product engineering. USC: AI research; LinkedIn: AI evaluation; HARMAN: software engineering." width="100%"></p>
+<p align="center">
+  <img src="assets/agentic-banner.png" width="100%" alt="Ankita A Khartmol — Software Engineer / Applied AI. I build for the moments the demo doesn't show. MS Computer Science, University of Southern California. USC Research / LinkedIn / HARMAN.">
+</p>
+<p align="center">
+  <a href="#selected-work">Selected Work</a> &nbsp; / &nbsp;
+  <a href="#professional-journey">Experience</a> &nbsp; / &nbsp;
+  <a href="#education--research">Research</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/ankitakhartmol/">LinkedIn ↗</a>
+</p>
 
-<p align="center"><a href="#selected-work"><img src="assets/editorial/nav-selected-work.png" width="24%" alt="Selected Work"></a> <a href="#experience"><img src="assets/editorial/nav-experience.png" width="24%" alt="Experience"></a> <a href="#education--research"><img src="assets/editorial/nav-research.png" width="24%" alt="Research"></a> <a href="#connect"><img src="assets/editorial/nav-connect.png" width="24%" alt="Connect ↗"></a></p>
+## A little about me
 
-## About me
+I'm a software engineer working at the intersection of artificial intelligence, backend systems and product development. I'm particularly interested in how intelligent systems behave beyond the happy path — how they reason, recover, execute actions and verify their outcomes.
 
-<p align="center"><img src="assets/editorial/about.png" alt="Curious about intelligence. Serious about engineering. I&#x27;m a software engineer with a background in AI research, backend systems and end-to-end product development. I&#x27;m interested in how intelligent systems behave beyond the happy path — how they reason, recover, take action and earn trust. Most AI features fail at the edges, not in the demo. Finding those edges is the work I like best." width="100%"></p>
+> *Most AI features fail at the edges, not in the demo. Finding those edges is the work I like best.*
 
-## Selected work
+---
 
-<p align="center"><img src="assets/editorial/selected-work.png" alt="Ideas into systems. Three products. Three perspectives on intelligence." width="100%"></p>
+## Selected Work
 
-<p align="center"><a href="https://github.com/Ankita2525/opspilot"><img src="assets/editorial/opspilot-title.png" alt="Case study 001: OpsPilot — INFRASTRUCTURE INTELLIGENCE. Intelligence for the unexpected." width="100%"></a></p>
+*Three products. Three problem spaces. One engineering mindset.*
 
-<p align="center"><a href="https://github.com/Ankita2525/opspilot"><img src="assets/editorial/opspilot-screen.png" alt="Genuine OpsPilot screenshots showing human approval and recovery verification." width="100%"></a></p>
+| 01 · Infrastructure AI | 02 · Customer AI | 03 · Developer AI |
+| :--- | :--- | :--- |
+| **[OpsPilot](#opspilot)** | **[Escalyn AI](#escalyn-ai)** | **[RepoVerse](#repoverse)** |
+| Incident response | Customer resolution | Codebase intelligence |
 
-<p align="center"><img src="assets/editorial/opspilot-details.png" alt="Agentic Incident Response &amp; Automation. An intelligent investigation system that correlates runtime evidence, diagnoses infrastructure failures and verifies recovery after approved remediation. INVESTIGATE → DIAGNOSE → REMEDIATE → VERIFY. Python · FastAPI · LangGraph · PostgreSQL · Prometheus · OpenTelemetry · Docker." width="100%"></p>
+---
 
-<p align="center"><a href="https://github.com/Ankita2525/opspilot"><img src="assets/editorial/button-project.png" width="30%" alt="Explore project ↗"></a> <a href="https://opspilot-chi.vercel.app"><img src="assets/editorial/button-demo.png" width="30%" alt="View demo ↗"></a></p>
+<sub>01 / INFRASTRUCTURE INTELLIGENCE</sub>
 
-<p align="center"><a href="https://github.com/Ankita2525/Escalyn-AI"><img src="assets/editorial/escalyn-title.png" alt="Case study 002: Escalyn AI — CUSTOMER INTELLIGENCE. Beyond conversations. Intelligent resolutions." width="100%"></a></p>
+### OpsPilot
 
-<p align="center"><a href="https://github.com/Ankita2525/Escalyn-AI"><img src="https://raw.githubusercontent.com/Ankita2525/Escalyn-AI/main/docs/images/03-storefront.png" alt="Actual Escalyn AI storefront: fictional Acme Store, simulated commerce; no real purchases or payments." width="100%"></a></p>
+**Intelligence for the unexpected.**
 
-<p align="center"><img src="assets/editorial/escalyn-details.png" alt="Agentic Customer Support &amp; Resolution Platform. Connects conversational intelligence with knowledge-grounded reasoning, policy-controlled business actions and real-time human collaboration. UNDERSTAND → AUTHORIZE → RESOLVE → VERIFY. LangGraph · RAG · FastAPI · PostgreSQL · MCP · Voice AI · Groq." width="100%"></p>
+An agentic incident response system that investigates infrastructure failures, diagnoses root causes and verifies recovery following human-approved remediation.
 
-<p align="center"><a href="https://github.com/Ankita2525/Escalyn-AI"><img src="assets/editorial/button-project.png" width="30%" alt="Explore project ↗"></a> <a href="https://github.com/Ankita2525/Escalyn-AI/releases/tag/product-demo-v1"><img src="assets/editorial/button-film.png" width="30%" alt="Watch product film ↗"></a></p>
+<img src="assets/opspilot-concept.png" width="100%" alt="Conceptual illustration of incident telemetry rising during a failure and stabilizing after recovery verification. Illustrative, not measured telemetry.">
 
-<p align="center"><a href="https://github.com/Ankita2525/RepoVerse"><img src="assets/editorial/repoverse-title.png" alt="Case study 003: RepoVerse — DEVELOPER INTELLIGENCE. Knowledge hidden in code, made accessible." width="100%"></a></p>
+Evidence-grounded diagnosis · Human approval · Telemetry verification
 
-<p align="center"><a href="https://github.com/Ankita2525/RepoVerse"><img src="assets/editorial/repoverse-architecture.png" alt="RepoVerse documented architecture: GitHub repository, Gemini summaries, pgvector index, developer question, semantic retrieval and grounded answer with references. Architecture diagram, not UI screenshot." width="100%"></a></p>
+`Python` · `FastAPI` · `LangGraph` · `PostgreSQL` · `OpenTelemetry`
 
-<p align="center"><img src="assets/editorial/repoverse-details.png" alt="AI-Powered Codebase Intelligence. Transforms source code, repository history and engineering context into searchable knowledge with grounded references. INGEST → INDEX → RETRIEVE → UNDERSTAND. Next.js · TypeScript · tRPC · Prisma · Gemini · PostgreSQL · pgvector." width="100%"></p>
+[Explore repository ↗](https://github.com/Ankita2525/opspilot) · [Product demo ↗](https://opspilot-chi.vercel.app)
 
-<p align="center"><a href="https://github.com/Ankita2525/RepoVerse"><img src="assets/editorial/button-project.png" width="30%" alt="Explore project ↗"></a></p>
+---
 
-<p align="center"><em>Different problems. One engineering mindset.</em></p>
+<sub>02 / CUSTOMER INTELLIGENCE</sub>
+
+### Escalyn AI
+
+**Beyond conversations. Intelligent resolutions.**
+
+A multi-tenant agentic customer support platform connecting grounded reasoning with policy-controlled business actions and real-time human collaboration.
+
+<table>
+<tr><td>
+<a href="https://github.com/Ankita2525/Escalyn-AI/releases/tag/product-demo-v1"><img src="https://raw.githubusercontent.com/Ankita2525/Escalyn-AI/main/docs/media/product-demo-thumbnail.jpg" width="100%" alt="Escalyn AI — official product film thumbnail. Local sandbox with synthetic data and labelled mock-model captures; recorded real-model benchmark."></a>
+<br>
+<a href="https://github.com/Ankita2525/Escalyn-AI/releases/tag/product-demo-v1"><strong>▶ Watch the product film</strong></a>
+<br><sub>91 seconds · Full HD · Narrated demonstration</sub>
+</td></tr>
+</table>
+
+Multi-agent orchestration · Controlled transactions · Voice AI · Human handoff
+
+`FastAPI` · `LangGraph` · `RAG` · `PostgreSQL` · `MCP` · `Next.js`
+
+[Explore repository ↗](https://github.com/Ankita2525/Escalyn-AI) · [Product film ↗](https://github.com/Ankita2525/Escalyn-AI/releases/tag/product-demo-v1)
+
+---
+
+<sub>03 / DEVELOPER INTELLIGENCE</sub>
+
+### RepoVerse
+
+**Knowledge hidden in code, made accessible.**
+
+An AI-powered codebase intelligence platform that transforms repositories, source files and commit history into searchable engineering knowledge.
+
+| Core capabilities |
+| :--- |
+| GitHub repository ingestion |
+| Semantic codebase search |
+| Grounded Q&A with source references |
+| Intelligent commit analysis |
+
+`Next.js` · `TypeScript` · `Gemini` · `tRPC` · `PostgreSQL` · `pgvector`
+
+[Explore repository ↗](https://github.com/Ankita2525/RepoVerse)
+
+---
 
 ## Engineering in numbers
 
-<p align="center"><img src="assets/editorial/metrics.png" alt="HARMAN: AI voice and text workflows supporting 1M+ interactions; 28% lower p95 inference latency. USC: 12,000 recorded multimodal model responses; 180 hard cases analyzed." width="100%"></p>
+*Experience measured through engineering outcomes.*
 
-## Experience
+<table>
+<tr>
+<td width="50%"><h2>1M+</h2>AI voice &amp; text interactions supported<br><sub>HARMAN</sub></td>
+<td width="50%"><h2>12,000</h2>Multimodal model responses recorded<br><sub>USC Research</sub></td>
+</tr>
+<tr>
+<td width="50%"><h2>28%</h2>Reduction in p95 inference latency<br><sub>HARMAN</sub></td>
+<td width="50%"><h2>180</h2>AI failure cases analyzed<br><sub>USC Research</sub></td>
+</tr>
+</table>
 
-<p align="center"><img src="assets/editorial/experience.png" alt="USC Researcher — AI Systems (Apr 2026–Present): reproducible multimodal model evaluation and failure analysis. LinkedIn AI Trainer — LLM Evaluation &amp; AI Systems Reliability (Contract, Oct–Nov 2026): functional correctness, instruction adherence and human-in-the-loop validation. HARMAN Associate Engineer — Product Development (May 2022–Feb 2023): voice and text backend systems, production failure analysis, inference optimization." width="100%"></p>
+---
 
-<p align="center"><img src="assets/editorial/earlier-experience.png" alt="iPRIMED — Software Engineer Intern (2022): regression automation, ASR/NLP evaluation and CI/CD. Prinston Smart Engineers — Machine Learning Intern (2021): anomaly detection and cybersecurity analytics." width="100%"></p>
+## Professional journey
+
+*Experiences that shape how I build.*
+
+**University of Southern California**  
+Researcher — AI Systems  
+<sub>APR 2026 — PRESENT</sub>
+
+Building reproducible evaluation pipelines for vision-language models, investigating multimodal robustness, hallucinations and recurring model failure patterns.
+
+`PyTorch` · `BLIP-2` · `LLaVA` · `Hugging Face` · `OpenCV`
+
+**LinkedIn**  
+AI Trainer — LLM Evaluation & AI Systems Reliability (Contract)  
+<sub>OCT 2026 — NOV 2026</sub>
+
+Evaluated AI-generated applications for functional correctness, instruction adherence and reliability through structured human-in-the-loop validation.
+
+`LLM Evaluation` · `Software Validation` · `Failure Analysis`
+
+**HARMAN Connected Services**  
+Associate Engineer — Product Development  
+<sub>MAY 2022 — FEB 2023</sub>
+
+Engineered backend services and inference integrations for AI voice and text workflows, investigated production failures and optimized cloud-based inference performance.
+
+`Java` · `.NET` · `Python` · `AWS` · `REST APIs` · `CI/CD`
+
+**iPRIMED**  
+Software Engineer Intern  
+<sub>FEB 2022 — APR 2022</sub>
+
+Regression automation · ASR/NLP evaluation
+
+**Prinston Smart Engineers**  
+Machine Learning Intern  
+<sub>MAR 2021 — APR 2021</sub>
+
+Anomaly detection · Cybersecurity · Machine learning
+
+---
 
 ## Technical toolkit
 
-<p align="center"><img src="assets/editorial/toolkit.png" alt="AI &amp; Intelligence: LangGraph, PyTorch, RAG, MCP, LLM Evaluation, Hugging Face. Backend: Python, Java, C#, FastAPI, Node.js, .NET, REST APIs. Product: React, Next.js, TypeScript, JavaScript, tRPC. Data: PostgreSQL, pgvector, AWS, GCP, Docker, Redis. Reliability: RBAC, RLS, idempotency, Pytest, regression testing. Observability: Prometheus, OpenTelemetry, root-cause analysis, CI/CD." width="100%"></p>
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | Python, Java, TypeScript, JavaScript, C++, SQL |
+| AI & Agents | LangGraph, LangChain, RAG, MCP, Tool Calling, LLM Evaluation |
+| Machine Learning | PyTorch, TensorFlow, Scikit-learn, Hugging Face, OpenCV |
+| Backend | FastAPI, Flask, Node.js, .NET, REST APIs, tRPC |
+| Frontend | React, Next.js, TypeScript |
+| Data & Retrieval | PostgreSQL, pgvector, Redis, SQLite |
+| Cloud & DevOps | AWS, GCP, Docker, GitHub Actions, Linux |
+| Observability | Prometheus, OpenTelemetry, Root Cause Analysis |
+| Reliability | RBAC, RLS, Idempotency, Pytest, Regression Testing |
+
+---
 
 ## Education & research
 
-<p align="center"><img src="assets/editorial/education.png" alt="USC — Master of Science in Computer Science. Dayananda Sagar College of Engineering — Bachelor of Engineering in Computer Science &amp; Engineering. Publication: Survey on Crime Interpretation and Forecasting Using Machine Learning, IRJET, Volume 9, Issue 4, April 2022." width="100%"></p>
+**University of Southern California**  
+Master of Science in Computer Science  
+Artificial Intelligence · Machine Learning · NLP · Algorithms
 
-## Connect
+**Dayananda Sagar College of Engineering**  
+Bachelor of Engineering in Computer Science & Engineering  
+2018 — 2022
 
-<p align="center"><img src="assets/editorial/closing.png" alt="Stay curious. Build with intention. Make intelligence useful. — Ankita." width="100%"></p>
+**Published research · 2022**  
+Survey on Crime Interpretation and Forecasting Using Machine Learning  
+<sub>International Research Journal of Engineering and Technology · Volume 9 · Issue 4</sub>
 
-<p align="center"><a href="https://www.linkedin.com/in/ankitakhartmol/">LinkedIn ↗</a> &nbsp; / &nbsp; <a href="https://github.com/Ankita2525">GitHub ↗</a></p>
+---
 
-<p align="center"><sub>AK. — Personal Engineering Portfolio · 2026</sub></p>
+<div align="center">
+
+**Models reason. Systems validate. Products earn trust.**
+
+*Stay curious. Build with intention. Make intelligence useful.*
+
+[Connect on LinkedIn](https://www.linkedin.com/in/ankitakhartmol/) · [GitHub](https://github.com/Ankita2525)
+
+</div>
